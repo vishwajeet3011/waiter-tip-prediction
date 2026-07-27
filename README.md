@@ -15,7 +15,7 @@ This project predicts the tip amount given to a waiter using a Linear Regression
 * Smoker. Smoking status of the customer.
 * Day. Day of the week.
 * Time. Lunch or Dinner.
-* Size. Number of people at the table.
+* people. Number of people at the table.
 
 ### Target Variable
 
